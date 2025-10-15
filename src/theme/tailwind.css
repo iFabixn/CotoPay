@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --navy: #0a2540;
+    --gold: #d4af37;
+    --light: #f5f6f7;
+    --text: #0d1b2a;
+  }
+  
+  body {
+    @apply bg-light text-text;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-navy hover:bg-navy-800 text-white font-semibold px-4 py-2 rounded-lg transition-colors;
+  }
+  
+  .btn-secondary {
+    @apply bg-gold hover:bg-gold-700 text-navy font-semibold px-4 py-2 rounded-lg transition-colors;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-lg p-6 border border-gray-100;
+  }
+  
+  .input-field {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-navy focus:ring-1 focus:ring-navy;
+  }
+}
